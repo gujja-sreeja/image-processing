@@ -1,0 +1,17 @@
+# React
+image-processing-frontend/node_modules/
+image-processing-frontend/dist/
+
+# Spring Boot
+image-processing-backend/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
